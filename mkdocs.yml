@@ -475,6 +475,18 @@ nav:
         - notes/phase-4/week-11-enterprise-spring-security/section-8-cors-csrf-defense-in-depth.md
         - notes/phase-4/week-11-enterprise-spring-security/lab-guide.md
         - notes/phase-4/week-11-enterprise-spring-security/summary.md
+      - Week 12 - Stateless JWT, Method Security & OAuth 2.0 / OIDC:
+        - notes/phase-4/week-12-enterprise-spring-security/index.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-9-authorization-roles-authorities.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-10-custom-security-filters.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-11-stateless-jwt-authentication.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-12-method-level-security.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-13-oauth2-oidc-foundations.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-14-oauth2-social-login.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-15-oauth2-resource-server-keycloak.md
+        - notes/phase-4/week-12-enterprise-spring-security/section-16-spring-authorization-server.md
+        - notes/phase-4/week-12-enterprise-spring-security/lab-guide.md
+        - notes/phase-4/week-12-enterprise-spring-security/summary.md
 
   - Book Summaries:
     - books/index.md

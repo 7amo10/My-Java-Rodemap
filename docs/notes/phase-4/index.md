@@ -162,6 +162,17 @@ Master the Spring framework from first principles: IoC container internals, depe
 
     [:octicons-arrow-right-24: Explore Week 11](week-11-enterprise-spring-security/index.md)
 
+-   :material-key-chain:{ .lg .middle } **Week 12 — Stateless JWT, Method Security & OAuth 2.0 / OIDC**
+
+    ---
+
+    Master advanced distributed Spring Security 6/7: granular RBAC (`hasAuthority` vs `hasRole`), custom filter interception (`addFilterBefore`, `addFilterAfter`, `addFilterAt`), stateless HMAC-SHA JWT authentication, SpEL method-level guards (`@PreAuthorize`, `@PostAuthorize`, `@PreFilter`, `@PostFilter`), social login (`oauth2Login`), Keycloak Resource Servers, and custom Spring Authorization Server.
+
+    **Lab Guide:** [Stateless JWT Security, Method Authorization & OAuth2 Resource Server](week-12-enterprise-spring-security/lab-guide.md)  
+    **Lab Repo:** [:material-github: 7amo10/Spring-Labs — Week-12](https://github.com/7amo10/Spring-Labs/tree/main/Week-12-Stateless-JWT-Method-Security-OAuth2-Resource-Server)
+
+    [:octicons-arrow-right-24: Explore Week 12](week-12-enterprise-spring-security/index.md)
+
 </div>
 
 ---
@@ -385,6 +396,18 @@ flowchart TD
 - [x] Cross-Site Request Forgery (CSRF) threat analysis and the Synchronizer Token Pattern
 - [x] Solving the Spring Security 6 deferred CSRF token trap for SPAs using custom `CsrfCookieFilter`
 - [x] Week 11 Lab: Enterprise Banking Security Perimeter with Custom AuthenticationProvider & Filter Pipeline
+
+**Week 12 — Stateless JWT, Method Security & OAuth 2.0 / OIDC**
+
+- [x] Normalized `authorities` schema and `hasAuthority()` vs `hasRole()` (`ROLE_` prefix mechanics)
+- [x] Custom servlet filter interception via `addFilterBefore`, `addFilterAfter`, and `addFilterAt`
+- [x] Stateless JWT authentication (`SessionCreationPolicy.STATELESS`, `JWTTokenGeneratorFilter`, `JWTTokenValidatorFilter`, `/apiLogin`)
+- [x] Declarative method-level security via `@EnableMethodSecurity` (`@PreAuthorize`, `@PostAuthorize`, `@PreFilter`, `@PostFilter`)
+- [x] OAuth 2.0 & OIDC architecture: Authorization Code, PKCE, Client Credentials, Refresh Token rotation, and ID vs Access Tokens
+- [x] OAuth 2.0 Social Login integration via `oauth2Login()` and `ClientRegistrationRepository`
+- [x] Enterprise OAuth2 Resource Server with Keycloak (`KeycloakRoleConverter`, `KeycloakOpaqueRoleConverter`)
+- [x] Custom Spring Authorization Server with `RegisteredClientRepository`, RSA `JWKSource`, and `OAuth2TokenCustomizer`
+- [x] Week 12 Lab: Stateless JWT Security, Method Authorization & OAuth2 Resource Server
 
 ---
 
