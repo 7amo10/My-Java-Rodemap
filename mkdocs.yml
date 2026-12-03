@@ -487,6 +487,18 @@ nav:
         - notes/phase-4/week-12-enterprise-spring-security/section-16-spring-authorization-server.md
         - notes/phase-4/week-12-enterprise-spring-security/lab-guide.md
         - notes/phase-4/week-12-enterprise-spring-security/summary.md
+      - Week 13 - Spring Boot Testing, TDD, Mockito & REST Verification:
+        - notes/phase-4/week-13-spring-boot-testing/index.md
+        - notes/phase-4/week-13-spring-boot-testing/section-2-junit5-assertions-lifecycle-conditionals.md
+        - notes/phase-4/week-13-spring-boot-testing/section-3-tdd-and-parameterized-tests.md
+        - notes/phase-4/week-13-spring-boot-testing/section-4-spring-boot-unit-testing-support.md
+        - notes/phase-4/week-13-spring-boot-testing/section-5-mocking-with-mockito-spring-boot.md
+        - notes/phase-4/week-13-spring-boot-testing/section-6-reflection-test-utils.md
+        - notes/phase-4/week-13-spring-boot-testing/section-7-database-integration-testing.md
+        - notes/phase-4/week-13-spring-boot-testing/section-8-11-testing-mvc-web-apps.md
+        - notes/phase-4/week-13-spring-boot-testing/section-12-testing-spring-boot-rest-apis.md
+        - notes/phase-4/week-13-spring-boot-testing/lab-guide.md
+        - notes/phase-4/week-13-spring-boot-testing/summary.md
 
   - Book Summaries:
     - books/index.md

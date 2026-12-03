@@ -174,3 +174,4 @@ Each topic folder follows a consistent structure:
 - [x] Week 10: Aspect-Oriented Programming (AOP), Telemetry & Spring Boot 4 Updates (Lab 10)
 - [x] Week 11: Enterprise Spring Security: Filter Chains, Custom Providers, RBAC, CORS & CSRF (Lab 11)
 - [x] Week 12: Stateless JWT, Method Security & OAuth 2.0 / OIDC (Lab 12)
+- [x] Week 13: Spring Boot Testing: JUnit 5, TDD, Mockito, DB & REST Verification (Lab 13)

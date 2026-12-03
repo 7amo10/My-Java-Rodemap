@@ -173,6 +173,17 @@ Master the Spring framework from first principles: IoC container internals, depe
 
     [:octicons-arrow-right-24: Explore Week 12](week-12-enterprise-spring-security/index.md)
 
+-   :material-test-tube:{ .lg .middle } **Week 13 — Spring Boot Testing: JUnit 5, TDD, Mockito & REST Verification**
+
+    ---
+
+    Master full-spectrum automated testing in Spring Boot 4: JUnit 5 assertions and lifecycle hooks, Red-Green-Refactor TDD with CSV-backed `@ParameterizedTest` matrices, Spring TestContext prototype checks, Mockito test doubles (`@Mock`, `@MockitoBean`, `@Spy`), `ReflectionTestUtils`, embedded H2 database integration (`@SqlGroup`, `JdbcTemplate`), Spring MVC `ModelAndViewAssert`, and REST API verification via `MockMvc` and `jsonPath`.
+
+    **Lab Guide:** [Full-Spectrum Spring Boot Unit, TDD, Mockito & REST Testing](week-13-spring-boot-testing/lab-guide.md)  
+    **Lab Repo:** [:material-github: 7amo10/Spring-Labs — Week-13](https://github.com/7amo10/Spring-Labs/tree/main/Week-13-Spring-Boot-Unit-Testing-TDD-Mockito-REST)
+
+    [:octicons-arrow-right-24: Explore Week 13](week-13-spring-boot-testing/index.md)
+
 </div>
 
 ---
@@ -408,6 +419,18 @@ flowchart TD
 - [x] Enterprise OAuth2 Resource Server with Keycloak (`KeycloakRoleConverter`, `KeycloakOpaqueRoleConverter`)
 - [x] Custom Spring Authorization Server with `RegisteredClientRepository`, RSA `JWKSource`, and `OAuth2TokenCustomizer`
 - [x] Week 12 Lab: Stateless JWT Security, Method Authorization & OAuth2 Resource Server
+
+**Week 13 — Spring Boot Testing: JUnit 5, TDD, Mockito & REST Verification**
+
+- [x] JUnit 5 Jupiter assertions (`assertAll`, `assertSame`, `assertThrows`), lifecycle hooks, `@Order`, and conditional execution
+- [x] Red-Green-Refactor TDD workflow and parameterized matrices (`@CsvSource`, `@CsvFileSource`)
+- [x] Spring TestContext bootstrapping (`@SpringBootTest`), `@Value` injection, and prototype scope verification
+- [x] Service isolation with Mockito (`@Mock`, `@InjectMocks`, `@Spy`, `@MockitoBean`, `doThrow`, `verify`)
+- [x] Non-public member inspection and invocation via `ReflectionTestUtils`
+- [x] Embedded H2 database integration testing with `JdbcTemplate`, primary key resets, and `@Sql` / `@SqlGroup`
+- [x] Spring MVC Thymeleaf controller verification via `MockMvc` and `ModelAndViewAssert`
+- [x] REST API JSON testing via `MockMvc`, `ObjectMapper`, `jsonPath`, and `@Transactional` rollbacks
+- [x] Week 13 Lab: Full-Spectrum Spring Boot Unit, TDD, Mockito & REST Testing
 
 ---
 
